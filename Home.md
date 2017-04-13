@@ -18,7 +18,7 @@ sub vcl_recv {
 }	
 ```
 
-### Pass the ISO code to the backend servers using the first X-Forwarded-For IP if supplied
+### As previous but using the first X-Forwarded-For IP if supplied
 
 ```
 import geoip2;
