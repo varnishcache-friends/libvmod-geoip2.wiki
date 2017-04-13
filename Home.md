@@ -2,7 +2,7 @@ Welcome to the libvmod-geoip2 wiki!
 
 ## Examples
 
-N.B.: you need to supply the full path for the mmdb file, e.g. `/var/db/maxmind/GeoLite2-Country.mmdb`.
+Please note you need to supply the full path for the mmdb file, e.g. `/var/db/maxmind/GeoLite2-Country.mmdb`.
 
 ### Pass the ISO code to the backend servers
 
@@ -29,6 +29,7 @@ sub vcl_init {
 
 sub vcl_recv {
     set req.http.X-Country-Code = country.lookup("country/iso_code", 
-        std.ip(regsub(req.http.X-Forwarded-For, "^(\d+\.\d+\.\d+\.\d+).*", "\1"), client.ip));
+        std.ip(regsub(req.http.X-Forwarded-For, "^(\d+\.\d+\.\d+\.\d+).*", "\1"), 
+            client.ip));
 }
 ```
