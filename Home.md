@@ -2,7 +2,7 @@ Welcome to the libvmod-geoip2 wiki!
 
 ## Examples
 
-Please note you need to supply the full path for the mmdb file, e.g. `/var/db/maxmind/GeoLite2-Country.mmdb`.
+Please note you need to supply the full path for the mmdb files below, e.g. `/var/db/maxmind/GeoLite2-Country.mmdb`.
 
 ### Pass the ISO code to the backend servers
 
