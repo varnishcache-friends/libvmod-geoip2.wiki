@@ -34,7 +34,7 @@ sub vcl_recv {
 }
 ```
 
-### Pass the city name to the backend servers
+### Pass the city and state to the backend servers
 
 ```
 import geoip2;
@@ -44,6 +44,7 @@ sub vcl_init {
 }
 
 sub vcl_recv {
-    set req.http.X-Country-Code = country.lookup("city/names/en", client.ip);
+    set req.http.X-City-Name = country.lookup("city/names/en", client.ip);
+    set req.http.X-State-Name = country.lookup("subdivisions/0/names/en", client.ip);
 }	
 ```
