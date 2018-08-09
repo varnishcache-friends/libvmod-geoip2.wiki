@@ -1,5 +1,3 @@
-Welcome to the libvmod-geoip2 wiki!
-
 ## Examples
 
 Please note you need to supply the full path to the mmdb files below, e.g. `/var/db/maxmind/GeoLite2-Country.mmdb`.
