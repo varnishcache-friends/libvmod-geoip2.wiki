@@ -48,3 +48,5 @@ sub vcl_recv {
     set req.http.X-State-Name = country.lookup("subdivisions/0/names/en", client.ip);
 }	
 ```
+
+For more information see [mmdblookup](https://maxmind.github.io/libmaxminddb/mmdblookup).
