@@ -33,3 +33,17 @@ sub vcl_recv {
             client.ip));
 }
 ```
+
+### Pass the city name to the backend servers
+
+```
+import geoip2;
+
+sub vcl_init {
+    new country = geoip2.geoip2("GeoLite2-City.mmdb");
+}
+
+sub vcl_recv {
+    set req.http.X-Country-Code = country.lookup("city/names/en", client.ip);
+}	
+```
