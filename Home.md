@@ -40,12 +40,12 @@ sub vcl_recv {
 import geoip2;
 
 sub vcl_init {
-    new country = geoip2.geoip2("GeoLite2-City.mmdb");
+    new city = geoip2.geoip2("GeoLite2-City.mmdb");
 }
 
 sub vcl_recv {
-    set req.http.X-City-Name = country.lookup("city/names/en", client.ip);
-    set req.http.X-State-Name = country.lookup("subdivisions/0/names/en", client.ip);
+    set req.http.X-City-Name = city.lookup("city/names/en", client.ip);
+    set req.http.X-State-Name = city.lookup("subdivisions/0/names/en", client.ip);
 }	
 ```
 
