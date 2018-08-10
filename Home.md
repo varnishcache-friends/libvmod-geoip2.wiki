@@ -47,7 +47,7 @@ sub vcl_recv {
 }	
 ```
 
-### Database details
+## Database details
 
 GeoIP2 databases can be inspected using [mmdblookup(1)](https://maxmind.github.io/libmaxminddb/mmdblookup).
 
