@@ -27,7 +27,7 @@ sub vcl_init {
 
 sub vcl_recv {
     set req.http.Country-Code = country.lookup("country/iso_code", 
-        std.ip(regsub(req.http.X-Forwarded-For, "^(\d+\.\d+\.\d+\.\d+).*", "\1"), 
+        std.ip(regsub(req.http.X-Forwarded-For, "^([^, ]+).*", "\1"), 
             client.ip));
 }
 ```
