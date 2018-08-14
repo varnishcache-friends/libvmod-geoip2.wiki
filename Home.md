@@ -12,7 +12,7 @@ sub vcl_init {
 }
 
 sub vcl_recv {
-    set req.http.X-Country-Code = country.lookup("country/iso_code", client.ip);
+    set req.http.Country-Code = country.lookup("country/iso_code", client.ip);
 }	
 ```
 
@@ -26,7 +26,7 @@ sub vcl_init {
 }
 
 sub vcl_recv {
-    set req.http.X-Country-Code = country.lookup("country/iso_code", 
+    set req.http.Country-Code = country.lookup("country/iso_code", 
         std.ip(regsub(req.http.X-Forwarded-For, "^(\d+\.\d+\.\d+\.\d+).*", "\1"), 
             client.ip));
 }
@@ -42,8 +42,8 @@ sub vcl_init {
 }
 
 sub vcl_recv {
-    set req.http.X-City-Name = city.lookup("city/names/en", client.ip);
-    set req.http.X-State-Name = city.lookup("subdivisions/0/names/en", client.ip);
+    set req.http.City-Name = city.lookup("city/names/en", client.ip);
+    set req.http.State-Name = city.lookup("subdivisions/0/names/en", client.ip);
 }	
 ```
 
