@@ -1,3 +1,23 @@
+## Installation
+
+Third-party packages are available for CentOS / RedHat 7.
+Instruction for Varnish 4.1 and 6.0 are provided below.
+
+### Varnish 4.1.x
+
+```
+yum install https://extras.getpagespeed.com/release-el7-latest.rpm
+yum install vmod-geoip2
+```
+
+### Varnish 6.0.x
+
+```
+yum install https://extras.getpagespeed.com/release-el7-latest.rpm yum-utils
+yum-config-manager --enable getpagespeed-extras-varnish60
+yum install vmod-geoip2
+```
+
 ## Examples
 
 Please note you need to supply the full path to the mmdb files below, e.g. `/var/db/maxmind/GeoLite2-Country.mmdb`.
