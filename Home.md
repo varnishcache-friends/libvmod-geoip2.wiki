@@ -1,1 +1,1 @@
-See individual pages on the right.
+See pages on the right-hand side.
