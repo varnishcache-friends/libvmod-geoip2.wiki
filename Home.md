@@ -1,6 +1,6 @@
 ## Packages
 
-Third-party packages are available for CentOS / RedHat 7.  
+Third party packages are available for CentOS / RedHat 7.  
 Instruction for Varnish 4.1 and 6.0 LTS are provided below.
 
 ### Varnish 4.1
