@@ -1,6 +1,6 @@
 Please note you need to supply the full path to the mmdb files below, e.g. `/var/db/maxmind/GeoLite2-Country.mmdb`.
 
-### Pass the country ISO code to the backend servers
+## Pass the country ISO code to the backend servers
 
 ```
 import geoip2;
@@ -14,7 +14,7 @@ sub vcl_recv {
 }	
 ```
 
-### As previous but using the first X-Forwarded-For IP if supplied
+## As previous but using the first X-Forwarded-For IP if supplied
 
 ```
 import geoip2;
@@ -30,7 +30,7 @@ sub vcl_recv {
 }
 ```
 
-### Pass the city and state to the backend servers
+## Pass the city and state to the backend servers
 
 ```
 import geoip2;
